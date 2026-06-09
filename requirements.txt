@@ -1,0 +1,5 @@
+python-dotenv==1.2.2
+requests==2.33.1
+charset-normalizer==3.4.7
+certifi==2026.4.22
+idna==3.13
